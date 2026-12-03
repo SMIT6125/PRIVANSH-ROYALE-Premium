@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+:root{--gold:#d0ad69;--gold2:#f4dfad;--bg:#070707;--panel:#121212;--muted:#aaa;--line:#382e1d}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--bg);color:#f6f2e9;font-family:'DM Sans',sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}
+.container{width:min(1200px,92%);margin:auto}.top{background:#050505;text-align:center;color:var(--gold);font-size:.68rem;letter-spacing:4px;padding:8px;border-bottom:1px solid #241e13}
+header{position:sticky;top:0;z-index:20;background:rgba(5,5,5,.94);backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.nav{height:78px;display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font:700 1.65rem 'Cormorant Garamond';letter-spacing:3px;color:var(--gold2)}.brand small{display:block;text-align:center;font: .55rem 'DM Sans';letter-spacing:4px;color:#aaa}
+nav{display:flex;gap:24px}nav a{font-size:.78rem;letter-spacing:1.5px;text-transform:uppercase;color:#ddd}nav a:hover,nav a.active{color:var(--gold2)}
+.menu{display:none;background:transparent;border:1px solid var(--gold);color:var(--gold2);padding:8px 12px}
+.hero{min-height:720px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(0,0,0,.9),rgba(0,0,0,.45) 55%,rgba(0,0,0,.15)),url('https://editorial.pxcrush.net/carsales/general/editorial/zagami_bespoke_3681.jpg') center/cover}
+.hero-inner{padding:95px 0;max-width:700px}.eyebrow{font-size:.7rem;letter-spacing:5px;color:var(--gold2);text-transform:uppercase;font-weight:700}
+h1,h2,h3{font-family:'Cormorant Garamond';line-height:1.06}h1{font-size:clamp(3.4rem,8vw,7rem);margin:18px 0}h1 span,h2 span,.gold{color:var(--gold2)}
+h2{font-size:clamp(2.6rem,5vw,4.5rem)}h3{font-size:1.8rem}.lead{color:#ccc;max-width:650px}
+.btn{display:inline-block;border:1px solid var(--gold);padding:12px 20px;margin:22px 10px 0 0;color:var(--gold2);font-size:.72rem;letter-spacing:2px;text-transform:uppercase;cursor:pointer;background:transparent}
+.btn.primary,.btn:hover{background:var(--gold);color:#090909}.section{padding:85px 0}.center{text-align:center}.section-head{margin:0 auto 40px;text-align:center;max-width:760px}.section-head h2{margin:12px 0}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.vehicle{background:var(--panel);border:1px solid #302718;overflow:hidden;transition:.25s}.vehicle:hover{transform:translateY(-5px);border-color:var(--gold)}
+.vehicle .photo{height:230px;background:#161616;overflow:hidden}.vehicle img{height:100%;transition:.5s}.vehicle:hover img{transform:scale(1.045)}
+.vbody{padding:20px}.tag{font-size:.65rem;color:var(--gold);letter-spacing:2px;text-transform:uppercase}.vbody h3{margin:8px 0}.price{color:var(--gold2);font-weight:700;margin:10px 0}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.actions a,.actions button{font:600 .65rem 'DM Sans';letter-spacing:1px;text-transform:uppercase;padding:9px 11px;border:1px solid #6e5731;color:var(--gold2);background:none;cursor:pointer}.actions a:hover,.actions button:hover{background:var(--gold);color:#090909}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.feature img{height:430px;border:1px solid #5a4728}.feature p{color:#c8c4bc;margin-top:18px}
+.band{background:linear-gradient(90deg,#17120b,#302416,#17120b);border-block:1px solid #594526;padding:65px 20px;text-align:center}
+.pagehero{padding:90px 0;background:linear-gradient(90deg,rgba(0,0,0,.9),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2000&q=90') center/cover}
+.pagehero h1{font-size:clamp(3rem,7vw,5.6rem)}
+.model-box{display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:60;padding:3vh 3vw}.model-box.open{display:flex;align-items:center;justify-content:center}.model-inner{width:min(1100px,96vw);height:min(760px,90vh);background:#101010;border:1px solid var(--gold);position:relative;padding:12px}.model-inner iframe{width:100%;height:100%;border:0}.close-model{position:absolute;right:12px;top:12px;z-index:2;background:#111;color:#fff;border:1px solid var(--gold);padding:8px 13px;cursor:pointer}
+footer{padding:45px 0 22px;background:#030303;border-top:1px solid var(--line)}.footrow{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}footer p,footer a{color:#aaa;font-size:.85rem}.copy{text-align:center;border-top:1px solid #242424;margin-top:25px;padding-top:18px;color:#777;font-size:.72rem}
+form{display:grid;gap:13px;max-width:650px}input,textarea,select{width:100%;padding:14px;background:#141414;border:1px solid #594526;color:white;font:inherit}textarea{min-height:120px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.feature{grid-template-columns:1fr}.feature img{height:330px}}
+@media(max-width:620px){.menu{display:block}nav{display:none;position:absolute;top:78px;left:0;right:0;background:#050505;padding:22px;flex-direction:column}nav.open{display:flex}.grid{grid-template-columns:1fr}.section{padding:62px 0}.hero{min-height:580px}.brand{font-size:1.35rem}}
+
+/* Combined Kawasaki Ninja H2R + Lamborghini Aventador SVJ home-page hero */
+.hero-combo{width:100%;background:#050505;overflow:hidden}
+.hero-combo img{width:100%;height:auto;display:block;object-fit:cover}
+@media(max-width:620px){.hero-combo img{min-height:260px;object-fit:cover;object-position:center}}
+
+/* Premium home-page hero */
+.royale-hero{position:relative;min-height:690px;display:flex;align-items:center;isolation:isolate;overflow:hidden;background:#050505}
+.royale-hero-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 56%;z-index:-2}
+.royale-hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.78) 36%,rgba(0,0,0,.22) 76%,rgba(0,0,0,.12) 100%),linear-gradient(0deg,rgba(0,0,0,.78),transparent 42%)}
+.royale-hero-content{width:min(1200px,92%);margin:0 auto;padding:72px 0 42px;position:relative}
+.royale-hero h1{font-size:clamp(3.2rem,7vw,6.2rem);letter-spacing:4px;margin:14px 0 8px;text-shadow:0 5px 24px #000}
+.royale-hero-sub{font-family:'Cormorant Garamond',serif;font-size:clamp(1.25rem,2.5vw,2rem);color:#f4dfad;letter-spacing:1px}
+.royale-hero-sub i{color:var(--gold);font-style:normal;padding:0 8px}
+.royale-hero-copy{color:#e0d8c9;max-width:510px;margin-top:8px}
+.royale-hero-actions{display:flex;flex-wrap:wrap;gap:4px}
+.royale-hero-prices{display:flex;gap:12px;flex-wrap:wrap;margin-top:38px}
+.royale-hero-prices>div{min-width:230px;padding:14px 17px;background:rgba(5,5,5,.78);border:1px solid rgba(208,173,105,.72);backdrop-filter:blur(8px);display:grid;gap:4px}
+.royale-hero-prices small{font-size:.57rem;letter-spacing:1.5px;color:#c9b17e}
+.royale-hero-prices strong{font:600 1.2rem 'Cormorant Garamond';color:#fff}
+.royale-hero-prices b{font-size:1.05rem;color:var(--gold2)}
+.hero-link{justify-self:start;border:0;background:none;color:#e8cf98;text-decoration:underline;text-underline-offset:4px;font:600 .68rem 'DM Sans';letter-spacing:1px;cursor:pointer;padding:5px 0}
+.hero-disclaimer{display:block;color:#b9b2a5;font-size:.65rem;margin-top:10px}
+@media(max-width:700px){.royale-hero{min-height:760px;align-items:flex-end}.royale-hero-image{object-position:54% center}.royale-hero-shade{background:linear-gradient(0deg,rgba(0,0,0,.97) 0%,rgba(0,0,0,.8) 48%,rgba(0,0,0,.12) 100%)}.royale-hero-content{padding:230px 0 28px}.royale-hero h1{font-size:clamp(2.7rem,13vw,4.2rem)}.royale-hero-prices{gap:8px}.royale-hero-prices>div{flex:1 1 100%;min-width:0}.royale-hero-copy{max-width:390px}}
